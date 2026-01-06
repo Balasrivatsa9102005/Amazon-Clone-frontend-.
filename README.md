@@ -34,17 +34,4 @@ A simplified **Amazon-like e-commerce website** built with **HTML, CSS, and Java
 
 ---
 
-## Project Structure
 
-amazon-clone/
-│
-├── index.html # Homepage
-├── category.html # Category page
-├── cart.html # Shopping cart page
-├── img/ # Product and hero images
-├── scripts/
-│ ├── script.js # Homepage functionality
-│ ├── category.js # Category and search functionality
-│ └── cart.js # Cart functionality
-└── styles/
-└── style.css # All styles for the website
