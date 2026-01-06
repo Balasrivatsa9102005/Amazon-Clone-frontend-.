@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - ShopEasy</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <a href="index.html" class="logo">ShopEasy</a>
+        <div class="nav-right">
+            <a href="index.html" class="nav-link">Home</a>
+            <div class="cart-icon" onclick="window.location.href='cart.html'">
+                🛒
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="container">
+        <h1>Shopping Cart</h1>
+        
+        <div class="cart-container">
+           
+            <div class="cart-items" id="cart-items">
+                
+            </div>
+
+            <div class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-item">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+                <div class="summary-item">
+                    <span>Shipping</span>
+                    <span id="shipping">₹0</span>
+                </div>
+                <div class="total">
+                    <span>Total</span>
+                    <span id="total">₹0</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+                <a href="index.html" class="continue-shopping">Continue Shopping</a>
+            </div>
+        </div>
+    </div>
+    <div id="order-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        
+        <div class="order-success">
+            <div class="order-success-icon">✓</div>
+            <h2>Order Placed Successfully!</h2>
+            <p>Thank you for your purchase. Your order has been confirmed.</p>
+            
+            <div class="order-details">
+                <div class="order-info">
+                    <span><strong>Order ID:</strong></span>
+                    <span id="order-id">-</span>
+                </div>
+                <div class="order-info">
+                    <span><strong>Order Date:</strong></span>
+                    <span id="order-date">-</span>
+                </div>
+                <div class="order-info">
+                    <span><strong>Total Amount:</strong></span>
+                    <span id="order-total">-</span>
+                </div>
+            </div>
+            
+            <h3>Order Items:</h3>
+            <div class="order-items" id="order-items">
+              
+            </div>
+            
+            <div class="modal-actions">
+                <button id="continue-shopping-btn" class="modal-btn continue-btn">Continue Shopping</button>
+                <button class="modal-btn view-orders-btn">View All Orders</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <script src="scripts/cart.js"></script>
+</body>
+</html>
